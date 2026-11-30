@@ -13,5 +13,4 @@ Take a screenshot that shows the integration request and the Lambda function it 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
 **Your answer:**
-
-...
+The function is book-analyzer-dev. Chalice created a separate function because the Lab 07 function is started by an S3 upload, but the API routes are started by an HTTP request. 
